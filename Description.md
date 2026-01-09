@@ -3,7 +3,7 @@ It allows you to **highlight nearby storages**, **deposit items**, and **restock
 
 ---
 
-### 🔍 Highlight Storage
+## 🔍 Highlight Storage
 
 Highlights nearby storages that contain the selected item, making it easy to locate where items are stored across your base.
 
