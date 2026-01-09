@@ -5,7 +5,7 @@ It allows you to **highlight nearby storages**, **deposit items**, and **restock
 
 ### 🔍 Highlight Storage
 
-Highlights nearby storages that contain the selected item, making it easy to locate where items are stored across your base.
+Highlights nearby storages that contain the selected item when the highlight keybind is used, making it easy to locate where that item is stored.
 
 How it works
 - The selected item can be:
@@ -24,7 +24,7 @@ This makes it easy to distinguish exact matches from more general storage locati
 
 ### 📦 Deposit Items
 
-Deposits items from your inventory into nearby storages **without opening any containers**.
+Moves items from your inventory into nearby storages when the deposit keybind is used, without opening any containers.
 
 By default, depositing:
 - respects the selected item or item type
@@ -43,7 +43,7 @@ All modifiers can be **combined**, allowing precise control over:
 
 ### 🔄 Restock Items
 
-Restocks items from nearby storages directly into your inventory.
+Pulls items from nearby storages directly into your inventory when the restock keybind is used.
 
 By default, restocking:
 - matches the **exact item**
