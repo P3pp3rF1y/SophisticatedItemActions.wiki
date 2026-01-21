@@ -7,6 +7,8 @@ It allows you to **highlight nearby storages**, **deposit items**, and **restock
 
 Highlights nearby storages that contain the selected item when the highlight keybind is used, making it easy to locate where that item is stored.
 
+![Highlight storages with item](https://github.com/user-attachments/assets/b12dd28f-1696-4c4d-94b4-bc293979a296)
+
 How it works
 - The selected item can be:
   - the item you are holding
@@ -16,7 +18,8 @@ How it works
 
 Highlight colors
 - **Green** – exact item match (including item components)
-- **Blue** – item type match (same item, different components)
+- **Blue** – item type
+ match (same item, different components)
 
 This makes it easy to distinguish exact matches from more general storage locations at a glance.
 
@@ -25,6 +28,8 @@ This makes it easy to distinguish exact matches from more general storage locati
 ### 📦 Deposit Items
 
 Moves items from your inventory into nearby storages when the deposit keybind is used, without opening any containers.
+
+![Deposit items to storages](https://github.com/user-attachments/assets/730d39cf-8827-4f45-980e-aede6f51be40)
 
 By default, depositing:
 - respects the selected item or item type
@@ -44,6 +49,8 @@ All modifiers can be **combined**, allowing precise control over:
 ### 🔄 Restock Items
 
 Pulls items from nearby storages directly into your inventory when the restock keybind is used.
+
+![Restock items from storages](https://github.com/user-attachments/assets/b0aa689e-aa25-413f-bd19-e245d5740710)
 
 By default, restocking:
 - matches the **exact item**
